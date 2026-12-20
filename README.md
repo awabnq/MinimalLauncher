@@ -162,3 +162,15 @@ The Ambient button (or the remote's Menu button on the home screen) opens the in
 - Default pins for a fresh install: `DEFAULTS` in `Prefs.kt`.
 - Sizes: home rows 21sp with 26dp icons (`MainActivity.kt`), icon sizes in `App.kt`.
 - Accent colour for reorder mode, line width, animation speed: constants in `RowView.kt`.
+
+## License
+The source code is released under the [MIT License](LICENSE).
+
+The MIT License does not cover these bundled assets:
+- **App icons** in `app/src/main/assets/icons/`: these are the logos of the apps they stand for
+  (Netflix, Prime Video, YouTube, Apple TV and others), and they remain the trademarks of their
+  owners. They are included only so the launcher shows recognisable icons.
+- **Wallpaper** (`app/src/main/assets/wallpaper.jpg`): not covered by this license. Replace it
+  with your own if you redistribute the app.
+- **Google Sans Flex** font (`app/src/main/assets/fonts/`): licensed under the SIL Open Font
+  License, included as `OFL-google-sans-flex.txt`.
